@@ -1,0 +1,1432 @@
+{
+  "version": 2,
+  "campus": "University of Amar Telidji - Pole 2 Techno",
+  "landmarks": [
+    {
+      "id": "gate",
+      "nameAr": "البوابة الرئيسية",
+      "nameEn": "Main Entrance",
+      "u": 0.49,
+      "v": 101.37,
+      "w": 20,
+      "d": 6,
+      "rot": 0,
+      "scale": 1,
+      "teleportOffset": {
+        "du": 0,
+        "dv": -12
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 10.5,
+      "kind": "gate",
+      "h": 9
+    },
+    {
+      "id": "admin-mx689u0u",
+      "nameAr": "المجمع الاداري",
+      "nameEn": "Admin Block",
+      "u": 29.973597416339825,
+      "v": 34.42345550822839,
+      "w": 22,
+      "d": 10,
+      "rot": 270,
+      "scale": 0.8,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 13
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 12.5,
+      "kind": "admin",
+      "h": 15
+    },
+    {
+      "id": "amphi-mx68fc04",
+      "nameAr": "مدرج_C",
+      "nameEn": "New Amphi",
+      "u": 69.74,
+      "v": -0.32,
+      "w": 8,
+      "d": 8,
+      "rot": 270,
+      "scale": 0.7,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 13
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 10.5,
+      "kind": "amphi",
+      "h": 9
+    },
+    {
+      "id": "amphi-mx68gxxq",
+      "nameAr": "مدرج_B",
+      "nameEn": "New Amphi",
+      "u": 69.85,
+      "v": -10.17,
+      "w": 8,
+      "d": 8,
+      "rot": 270,
+      "scale": 0.7,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 13
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 10.5,
+      "kind": "amphi",
+      "h": 9
+    },
+    {
+      "id": "amphi-mx68hjgu",
+      "nameAr": "مدرج _A",
+      "nameEn": "New Amphi",
+      "u": 69.88,
+      "v": -20.32,
+      "w": 8,
+      "d": 8,
+      "rot": 270,
+      "scale": 0.7,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 13
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 10.5,
+      "kind": "amphi",
+      "h": 9
+    },
+    {
+      "id": "amphi-mx68j9av",
+      "nameAr": "مدرج_D",
+      "nameEn": "New Amphi",
+      "u": 68.5,
+      "v": 27.8,
+      "w": 8,
+      "d": 8,
+      "rot": 270,
+      "scale": 0.7,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 13
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 10.5,
+      "kind": "amphi",
+      "h": 9
+    },
+    {
+      "id": "amphi-mx68kanq",
+      "nameAr": "مدرج_E",
+      "nameEn": "New Amphi",
+      "u": 68.37,
+      "v": 37.95,
+      "w": 8,
+      "d": 8,
+      "rot": 270,
+      "scale": 0.7,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 13
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 10.5,
+      "kind": "amphi",
+      "h": 9
+    },
+    {
+      "id": "amphi-mx68kkb0",
+      "nameAr": "مدرج_F",
+      "nameEn": "New Amphi",
+      "u": 68.41,
+      "v": 48.11,
+      "w": 8,
+      "d": 8,
+      "rot": 270,
+      "scale": 0.7,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 13
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 10.5,
+      "kind": "amphi",
+      "h": 9
+    },
+    {
+      "id": "classrooms-mx68m6qd",
+      "nameAr": "كلية العلوم - المجمع البيداغوجي_B",
+      "nameEn": "Classrooms",
+      "u": 41.44389028010717,
+      "v": 73.65523345938865,
+      "w": 16,
+      "d": 18,
+      "rot": 180,
+      "scale": 0.7,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 16
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 12.5,
+      "kind": "classrooms",
+      "h": 15
+    },
+    {
+      "id": "classrooms-mx692uo7",
+      "nameAr": "قاعات تدريس",
+      "nameEn": "Classrooms",
+      "u": 49.59,
+      "v": 29.12,
+      "w": 20,
+      "d": 16,
+      "rot": 0,
+      "scale": 0.6,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 16
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 12.5,
+      "kind": "classrooms",
+      "h": 15
+    },
+    {
+      "id": "classrooms-mx696m8t",
+      "nameAr": "كلية العلوم - المجمع البيداغوجي_B",
+      "nameEn": "Classrooms",
+      "u": 28.33049839229709,
+      "v": 65.3281257548869,
+      "w": 22,
+      "d": 10,
+      "rot": 90,
+      "scale": 0.7,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 16
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 12.5,
+      "kind": "classrooms",
+      "h": 15
+    },
+    {
+      "id": "courtyard-mx697lei",
+      "nameAr": "ساحة جديدة",
+      "nameEn": "Courtyard",
+      "u": 49.39,
+      "v": 45.41,
+      "w": 14,
+      "d": 14,
+      "rot": 0,
+      "scale": 0.6,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 23
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 7.5,
+      "kind": "courtyard",
+      "h": 9
+    },
+    {
+      "id": "labs-mx69bwhx",
+      "nameAr": "مخبر جديد",
+      "nameEn": "New Lab",
+      "u": 67.61625737571299,
+      "v": 79.38667935288004,
+      "w": 26,
+      "d": 14,
+      "rot": 90,
+      "scale": 0.7,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 16
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 12.5,
+      "kind": "labs",
+      "h": 12
+    },
+    {
+      "id": "labs-mx69cgfg",
+      "nameAr": "مجمع مخابر قسم هندسة ميكانيكية",
+      "nameEn": "New Lab",
+      "u": 91.42133944833573,
+      "v": 85.97286435547561,
+      "w": 22,
+      "d": 10,
+      "rot": 270,
+      "scale": 0.7,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 16
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 12.5,
+      "kind": "labs",
+      "h": 12
+    },
+    {
+      "id": "amphi-mx69ddm5",
+      "nameAr": "مدرج_G",
+      "nameEn": "New Amphi",
+      "u": 89.8,
+      "v": 27.04,
+      "w": 8,
+      "d": 8,
+      "rot": 90,
+      "scale": 0.7,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 13
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 10.5,
+      "kind": "amphi",
+      "h": 9
+    },
+    {
+      "id": "amphi-mx69e5sw",
+      "nameAr": "مدرج جديد",
+      "nameEn": "New Amphi",
+      "u": 89.74233146745819,
+      "v": 39.07943158757814,
+      "w": 10,
+      "d": 10,
+      "rot": 90,
+      "scale": 0.8,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 13
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 10.5,
+      "kind": "amphi",
+      "h": 9
+    },
+    {
+      "id": "classrooms-mx69g90u",
+      "nameAr": "كلية الرياضيات و الاعلام الالي",
+      "nameEn": "Classrooms",
+      "u": 91.91272383353427,
+      "v": -10.685650385727243,
+      "w": 22,
+      "d": 12,
+      "rot": 90,
+      "scale": 0.8,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 16
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 12.5,
+      "kind": "classrooms",
+      "h": 15
+    },
+    {
+      "id": "labs-mx69gqjh",
+      "nameAr": "مخبر جديد",
+      "nameEn": "New Lab",
+      "u": 96.13722214680894,
+      "v": -30.703348498997634,
+      "w": 24,
+      "d": 12,
+      "rot": 180,
+      "scale": 0.7,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 16
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 12.5,
+      "kind": "labs",
+      "h": 15
+    },
+    {
+      "id": "courtyard-mx69hde4",
+      "nameAr": "ساحة جديدة",
+      "nameEn": "Courtyard",
+      "u": 110.81565063793403,
+      "v": -9.196416817961063,
+      "w": 18,
+      "d": 18,
+      "rot": 0,
+      "scale": 0.6,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 23
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 7.5,
+      "kind": "courtyard",
+      "h": 6
+    },
+    {
+      "id": "courtyard-mx69imkd",
+      "nameAr": "ساحة جديدة",
+      "nameEn": "Courtyard",
+      "u": 51.9538915377992,
+      "v": -7.707423954219104,
+      "w": 22,
+      "d": 22,
+      "rot": 0,
+      "scale": 0.8,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 23
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 7.5,
+      "kind": "courtyard",
+      "h": 7.5
+    },
+    {
+      "id": "classrooms-mx69iued",
+      "nameAr": "كلية العلوم -المجمع البيداغوجي_A",
+      "nameEn": "Classrooms",
+      "u": 29.466111934043887,
+      "v": -6.122906719592738,
+      "w": 28,
+      "d": 18,
+      "rot": 90,
+      "scale": 0.9,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 16
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 12.5,
+      "kind": "classrooms",
+      "h": 15
+    },
+    {
+      "id": "classrooms-mx69jdmd",
+      "nameAr": "كلية العلوم -المجمع البيداغوجي_A",
+      "nameEn": "Classrooms",
+      "u": 39.19846558302925,
+      "v": -29.96115321410494,
+      "w": 28,
+      "d": 18,
+      "rot": 0,
+      "scale": 1,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 16
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 12.5,
+      "kind": "classrooms",
+      "h": 15
+    },
+    {
+      "id": "courtyard-mx69klni",
+      "nameAr": "ساحة جديدة",
+      "nameEn": "Courtyard",
+      "u": 109.729440340814,
+      "v": 55.60265773873574,
+      "w": 28,
+      "d": 28,
+      "rot": 0,
+      "scale": 0.6,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 23
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 7.5,
+      "kind": "courtyard",
+      "h": 9
+    },
+    {
+      "id": "classrooms-mx69l86d",
+      "nameAr": "قاعات تدريس",
+      "nameEn": "Classrooms",
+      "u": 110.82559015988755,
+      "v": 26.476801980516598,
+      "w": 20,
+      "d": 14,
+      "rot": 0,
+      "scale": 0.6,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 16
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 12.5,
+      "kind": "classrooms",
+      "h": 15
+    },
+    {
+      "id": "classrooms-mx69u5v3",
+      "nameAr": "st unjinior",
+      "nameEn": "Classrooms",
+      "u": -85.55880720447382,
+      "v": 48.56159336321964,
+      "w": 34,
+      "d": 26,
+      "rot": 180,
+      "scale": 1.2,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 16
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 12.5,
+      "kind": "classrooms",
+      "h": 16.5
+    },
+    {
+      "id": "admin-mx69wmv3",
+      "nameAr": "نيابة رئاسة الجامعة المكلفة بالبحث العلمي",
+      "nameEn": "Admin Block",
+      "u": -2.4703563105386337,
+      "v": 47.602275959943896,
+      "w": 18,
+      "d": 10,
+      "rot": 345,
+      "scale": 0.7,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 13
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 12.5,
+      "kind": "admin",
+      "h": 16.5
+    },
+    {
+      "id": "amphi-mx69yddx",
+      "nameAr": "النادي",
+      "nameEn": "New Amphi",
+      "u": 4.600592619057716,
+      "v": 26.539702478644227,
+      "w": 14,
+      "d": 12,
+      "rot": 270,
+      "scale": 1,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 13
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 10.5,
+      "kind": "amphi",
+      "h": 6
+    },
+    {
+      "id": "courtyard-mx69z0om",
+      "nameAr": "ساحة جديدة",
+      "nameEn": "Courtyard",
+      "u": -17.16,
+      "v": 23.59,
+      "w": 16,
+      "d": 18,
+      "rot": 0,
+      "scale": 0.6,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 23
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 7.5,
+      "kind": "courtyard",
+      "h": 9
+    },
+    {
+      "id": "amphi-mx69z5ib",
+      "nameAr": "الذكاء الاصطناعي",
+      "nameEn": "New Amphi",
+      "u": -40.37,
+      "v": 23.48,
+      "w": 18,
+      "d": 12,
+      "rot": 90,
+      "scale": 1,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 13
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 10.5,
+      "kind": "amphi",
+      "h": 12
+    },
+    {
+      "id": "admin-mx6a4hfg",
+      "nameAr": "مبنى إداري",
+      "nameEn": "Admin Block",
+      "u": -35.290366693408075,
+      "v": 47.12960892390031,
+      "w": 26,
+      "d": 10,
+      "rot": 195,
+      "scale": 0.8,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 13
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 12.5,
+      "kind": "admin",
+      "h": 16.5
+    },
+    {
+      "id": "courtyard-mx6a8rx1",
+      "nameAr": "ساحة جديدة",
+      "nameEn": "Courtyard",
+      "u": -87.98429218072563,
+      "v": 19.49050530297929,
+      "w": 50,
+      "d": 18,
+      "rot": 0,
+      "scale": 0.6,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 23
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 7.5,
+      "kind": "courtyard",
+      "h": 9
+    },
+    {
+      "id": "classrooms-mx6acf8d",
+      "nameAr": "المكتبة المركزية",
+      "nameEn": "Classrooms",
+      "u": -13.969276429193805,
+      "v": -5.839172853314243,
+      "w": 40,
+      "d": 20,
+      "rot": 0,
+      "scale": 1.2,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 16
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 12.5,
+      "kind": "classrooms",
+      "h": 18
+    },
+    {
+      "id": "courtyard-mx6adeno",
+      "nameAr": "ساحة جديدة",
+      "nameEn": "Courtyard",
+      "u": -35.75489388433864,
+      "v": -30.740054730296,
+      "w": 30,
+      "d": 20,
+      "rot": 0,
+      "scale": 0.7,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 23
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 7.5,
+      "kind": "courtyard",
+      "h": 9
+    },
+    {
+      "id": "courtyard-mx6advy7",
+      "nameAr": "ساحة جديدة",
+      "nameEn": "Courtyard",
+      "u": -4.020601755964257,
+      "v": -31.142719923303368,
+      "w": 30,
+      "d": 20,
+      "rot": 0,
+      "scale": 0.7,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 23
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 7.5,
+      "kind": "courtyard",
+      "h": 9
+    },
+    {
+      "id": "classrooms-mx6aio65",
+      "nameAr": "المطعم",
+      "nameEn": "Classrooms",
+      "u": -5.87,
+      "v": -55.76,
+      "w": 30,
+      "d": 16,
+      "rot": 180,
+      "scale": 0.8,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 16
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 12.5,
+      "kind": "classrooms",
+      "h": 13.5
+    },
+    {
+      "id": "labs-mx6ak071",
+      "nameAr": "مجمع مخابر البحث",
+      "nameEn": "New Lab",
+      "u": -18.311105295724193,
+      "v": -88.53242846670867,
+      "w": 32,
+      "d": 20,
+      "rot": 0,
+      "scale": 1,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 16
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 12.5,
+      "kind": "labs",
+      "h": 9
+    },
+    {
+      "id": "gate-mx6avx1h",
+      "nameAr": "بوابة جديدة",
+      "nameEn": "Gate",
+      "u": 122.17,
+      "v": -57.18,
+      "w": 20,
+      "d": 6,
+      "rot": 90,
+      "scale": 0.7,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 9
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 10.5,
+      "kind": "gate",
+      "h": 9
+    },
+    {
+      "id": "amphi-mx6b1hto",
+      "nameAr": "amphi sport A",
+      "nameEn": "New Amphi",
+      "u": 113.9201636589564,
+      "v": -67.41569774680202,
+      "w": 6,
+      "d": 8,
+      "rot": 225,
+      "scale": 0.6,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 13
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 10.5,
+      "kind": "amphi",
+      "h": 9
+    },
+    {
+      "id": "amphi-mx6b1z9j",
+      "nameAr": "amphi sport B",
+      "nameEn": "New Amphi",
+      "u": 99.97934274063768,
+      "v": -74.26144851900422,
+      "w": 8,
+      "d": 12,
+      "rot": 45,
+      "scale": 0.7,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 13
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 10.5,
+      "kind": "amphi",
+      "h": 9
+    },
+    {
+      "id": "classrooms-mx6b3vba",
+      "nameAr": "معهد العلوم وتقنيات النشاطات البدنية",
+      "nameEn": "Classrooms",
+      "u": 110.13625192893082,
+      "v": -91.49752117763293,
+      "w": 18,
+      "d": 12,
+      "rot": 345,
+      "scale": 0.6,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 16
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 12.5,
+      "kind": "classrooms",
+      "h": 15
+    },
+    {
+      "id": "admin-mx6b4l1h",
+      "nameAr": "مكتبة المعهد",
+      "nameEn": "Admin Block",
+      "u": 78.61894298878336,
+      "v": -84.80737165487285,
+      "w": 22,
+      "d": 14,
+      "rot": 0,
+      "scale": 0.6,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 13
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 12.5,
+      "kind": "admin",
+      "h": 13.5
+    },
+    {
+      "id": "admin-mx6b4ubj",
+      "nameAr": "المسبح",
+      "nameEn": "Admin Block",
+      "u": 78.28986095091834,
+      "v": -65.873118500054,
+      "w": 18,
+      "d": 8,
+      "rot": 0,
+      "scale": 0.6,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 13
+      },
+      "yaw": 3.8746309394274117,
+      "labelHeight": 12.5,
+      "kind": "admin",
+      "h": 12
+    },
+    {
+      "id": "courtyard-mx7lrz0i",
+      "nameAr": "ساحة جديدة",
+      "nameEn": "Courtyard",
+      "u": 18.09055191685275,
+      "v": -14.22027445812026,
+      "w": 4,
+      "d": 33,
+      "h": 3.5,
+      "rot": 0,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 17
+      },
+      "yaw": 3.8746309394274117,
+      "kind": "courtyard"
+    },
+    {
+      "id": "admin-mx7lup2q",
+      "nameAr": "مصلي الذكور",
+      "nameEn": "Admin",
+      "u": 1.1725193778676228,
+      "v": 16.140486361390998,
+      "w": 6,
+      "d": 6,
+      "h": 6.5,
+      "rot": 180,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 12
+      },
+      "yaw": 3.8746309394274117,
+      "kind": "admin"
+    },
+    {
+      "id": "labs-mx7m9gkq",
+      "nameAr": "وحدة البحث في النباتات الطبية",
+      "nameEn": "Lab",
+      "u": -91.80363093963393,
+      "v": -78.54290345337917,
+      "w": 30,
+      "d": 22,
+      "h": 14,
+      "rot": 225,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 13
+      },
+      "yaw": 3.8746309394274117,
+      "kind": "labs"
+    },
+    {
+      "id": "admin-mx7ml9gt",
+      "nameAr": "مصلى ايناث",
+      "nameEn": "Admin",
+      "u": 8.71791297039824,
+      "v": 16.086116062163427,
+      "w": 7,
+      "d": 5,
+      "h": 6.5,
+      "rot": 180,
+      "teleportOffset": {
+        "du": 0,
+        "dv": 12
+      },
+      "yaw": 3.8746309394274117,
+      "kind": "admin"
+    }
+  ],
+  "roads": [
+    {
+      "id": "road-mx681vdg",
+      "u": 0.46,
+      "v": 94.33,
+      "length": 26.64,
+      "width": 6.66,
+      "rot": 90,
+      "type": "road"
+    },
+    {
+      "id": "road-mx682qjh",
+      "u": 7.75,
+      "v": 78.46,
+      "length": 21.26,
+      "width": 5.31,
+      "rot": 0,
+      "type": "road"
+    },
+    {
+      "id": "road-mx68319o",
+      "u": 16.208104063363084,
+      "v": 67.63994970457058,
+      "length": 26.24,
+      "width": 6.56,
+      "rot": 270,
+      "type": "road"
+    },
+    {
+      "id": "road-mx687s6e",
+      "u": 16.05,
+      "v": 45.26,
+      "length": 26.24,
+      "width": 6.56,
+      "rot": 270,
+      "type": "road"
+    },
+    {
+      "id": "road-mx68e7ni",
+      "u": 16.28,
+      "v": 23.67,
+      "length": 26.24,
+      "width": 6.56,
+      "rot": 90,
+      "type": "road"
+    },
+    {
+      "id": "road-mx68elst",
+      "u": 48.263786617947645,
+      "v": 13.078959257492523,
+      "length": 61.16,
+      "width": 7.289999999999999,
+      "rot": 0,
+      "type": "road"
+    },
+    {
+      "id": "road-mx68zrd1",
+      "u": 103.09304377398979,
+      "v": 12.96479577255232,
+      "length": 41.16,
+      "width": 7.289999999999999,
+      "rot": 0,
+      "type": "road"
+    },
+    {
+      "id": "road-mx698134",
+      "u": 80.38,
+      "v": 34.36,
+      "length": 26.24,
+      "width": 6.56,
+      "rot": 90,
+      "type": "road"
+    },
+    {
+      "id": "road-mx698rs9",
+      "u": 80.43,
+      "v": 60.44,
+      "length": 26.24,
+      "width": 6.56,
+      "rot": 90,
+      "type": "road"
+    },
+    {
+      "id": "road-mx69a1x2",
+      "u": 80.58,
+      "v": 85.43,
+      "length": 25.98,
+      "width": 6.5,
+      "rot": 90,
+      "type": "road"
+    },
+    {
+      "id": "road-mx69etha",
+      "u": 80.39,
+      "v": 10.23,
+      "length": 25.98,
+      "width": 6.5,
+      "rot": 90,
+      "type": "road"
+    },
+    {
+      "id": "road-mx69fkyc",
+      "u": 80.49,
+      "v": -14.74,
+      "length": 26.24,
+      "width": 6.56,
+      "rot": 90,
+      "type": "road"
+    },
+    {
+      "id": "road-mx69mfv8",
+      "u": 13.54,
+      "v": 7.21,
+      "length": 9.68,
+      "width": 4.84,
+      "rot": 300,
+      "type": "road"
+    },
+    {
+      "id": "road-mx69mz8y",
+      "u": 11.17,
+      "v": -5.21,
+      "length": 19.13,
+      "width": 4.78,
+      "rot": 270,
+      "type": "road"
+    },
+    {
+      "id": "road-mx69qzm6",
+      "u": -13.22,
+      "v": 75.72,
+      "length": 23.62,
+      "width": 5.9,
+      "rot": 345,
+      "type": "road"
+    },
+    {
+      "id": "road-mx69rl9s",
+      "u": -33.39,
+      "v": 70.03,
+      "length": 23.38,
+      "width": 5.85,
+      "rot": 165,
+      "type": "road"
+    },
+    {
+      "id": "road-mx69ryva",
+      "u": -55.53,
+      "v": 67.28,
+      "length": 23.62,
+      "width": 5.9,
+      "rot": 180,
+      "type": "road"
+    },
+    {
+      "id": "road-mx69v0yl",
+      "u": -84.69128056874533,
+      "v": 67.01177610280288,
+      "length": 35.129999999999995,
+      "width": 6.28,
+      "rot": 0,
+      "type": "road"
+    },
+    {
+      "id": "road-mx69ztxb",
+      "u": 6.73,
+      "v": 36.22,
+      "length": 12.61,
+      "width": 4.47,
+      "rot": 0,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6a0v04",
+      "u": -6.7,
+      "v": 36.4,
+      "length": 15.34,
+      "width": 4.4,
+      "rot": 0,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6a1pte",
+      "u": -22.64,
+      "v": 36.05,
+      "length": 19.13,
+      "width": 4.78,
+      "rot": 0,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6a277o",
+      "u": -41.4,
+      "v": 35.82,
+      "length": 19.13,
+      "width": 4.78,
+      "rot": 0,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6a2wtd",
+      "u": -55.71,
+      "v": 44.4,
+      "length": 40,
+      "width": 8.5,
+      "rot": 90,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6a9i1t",
+      "u": -1.46,
+      "v": 9.72,
+      "length": 29.16,
+      "width": 7.29,
+      "rot": 0,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6aa1nb",
+      "u": -29.22,
+      "v": 9.48,
+      "length": 29.16,
+      "width": 7.29,
+      "rot": 0,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6aahv0",
+      "u": -50.26,
+      "v": 9.54,
+      "length": 17.83,
+      "width": 7.79,
+      "rot": 0,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6aaxhx",
+      "u": -55.2,
+      "v": 16.69,
+      "length": 17.15,
+      "width": 8.57,
+      "rot": 270,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6abp4v",
+      "u": -55.57706054330073,
+      "v": -10.156145852994605,
+      "length": 32.4,
+      "width": 8.1,
+      "rot": 90,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6aby91",
+      "u": -55.5,
+      "v": -41.99,
+      "length": 32.4,
+      "width": 8.1,
+      "rot": 90,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6af52f",
+      "u": -55.36,
+      "v": -74.18,
+      "length": 32.4,
+      "width": 8.1,
+      "rot": 90,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6ag3pj",
+      "u": -40.72,
+      "v": -44.99,
+      "length": 26.24,
+      "width": 6.56,
+      "rot": 0,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6agqbo",
+      "u": -15.94,
+      "v": -45,
+      "length": 25.98,
+      "width": 6.5,
+      "rot": 0,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6ai0o7",
+      "u": -0.33,
+      "v": -44.77,
+      "length": 23.62,
+      "width": 5.9,
+      "rot": 0,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6ajb7g",
+      "u": 11.26,
+      "v": -22.69,
+      "length": 18.94,
+      "width": 4.74,
+      "rot": 270,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6al311",
+      "u": 11.22,
+      "v": -41.68,
+      "length": 19.13,
+      "width": 4.78,
+      "rot": 270,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6am7qx",
+      "u": 11.23,
+      "v": -60.08,
+      "length": 19.13,
+      "width": 4.78,
+      "rot": 90,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6amop4",
+      "u": 11.08,
+      "v": -78.88,
+      "length": 19.13,
+      "width": 4.78,
+      "rot": 90,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6anvle",
+      "u": 5.25,
+      "v": -66.13,
+      "length": 11.18,
+      "width": 4.4,
+      "rot": 150,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6aoqb1",
+      "u": -6.08,
+      "v": -69.07,
+      "length": 15.5,
+      "width": 4,
+      "rot": 180,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6apl6t",
+      "u": -19.32,
+      "v": -65.33,
+      "length": 15.5,
+      "width": 4,
+      "rot": 210,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6aqwjx",
+      "u": -9.8,
+      "v": -75.66,
+      "length": 15.5,
+      "width": 4,
+      "rot": 90,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6asdoe",
+      "u": -72.4,
+      "v": -44.37,
+      "length": 26.24,
+      "width": 6.56,
+      "rot": 0,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6asrho",
+      "u": -73.77,
+      "v": 4.27,
+      "length": 29.16,
+      "width": 7.29,
+      "rot": 0,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6aszxp",
+      "u": -102.71,
+      "v": 4.25,
+      "length": 29.16,
+      "width": 7.29,
+      "rot": 0,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6atls9",
+      "u": -98.42,
+      "v": -44.02,
+      "length": 26.24,
+      "width": 6.56,
+      "rot": 0,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6azrqc",
+      "u": 106.09,
+      "v": -58.03,
+      "length": 29.16,
+      "width": 7.29,
+      "rot": 0,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6b08cc",
+      "u": 78.58,
+      "v": -58.05,
+      "length": 29.16,
+      "width": 7.29,
+      "rot": 0,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6b2d8u",
+      "u": 91.82,
+      "v": -74.57,
+      "length": 26.24,
+      "width": 6.56,
+      "rot": 90,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6b80l9",
+      "u": 63.77,
+      "v": -67.78,
+      "length": 26.24,
+      "width": 6.56,
+      "rot": 90,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6b8ead",
+      "u": 63.81,
+      "v": -92.02,
+      "length": 25.98,
+      "width": 6.5,
+      "rot": 90,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6b99yp",
+      "u": 51.41,
+      "v": -57.41,
+      "length": 19.13,
+      "width": 4.78,
+      "rot": 0,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6b9kdi",
+      "u": 32.8,
+      "v": -57.35,
+      "length": 19.13,
+      "width": 4.78,
+      "rot": 0,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6b9se5",
+      "u": 19.1,
+      "v": -57.3,
+      "length": 18.75,
+      "width": 4.84,
+      "rot": 0,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6bbl7j",
+      "u": 79.07,
+      "v": -34.95,
+      "length": 15.5,
+      "width": 4,
+      "rot": 90,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6bcq5x",
+      "u": 76.8,
+      "v": -50.55,
+      "length": 17.22,
+      "width": 4.3,
+      "rot": 105,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6bofgt",
+      "u": -5.29,
+      "v": 24.05,
+      "length": 23.15,
+      "width": 5.79,
+      "rot": 90,
+      "type": "road"
+    },
+    {
+      "id": "road-mx6bp1li",
+      "u": -30.51,
+      "v": 22.93,
+      "length": 23.62,
+      "width": 5.9,
+      "rot": 90,
+      "type": "road"
+    },
+    {
+      "id": "road-mx7mdla1",
+      "u": 28.615940478510357,
+      "v": 42.802071095592645,
+      "length": 52,
+      "width": 16.5,
+      "rot": 90,
+      "type": "walkway"
+    },
+    {
+      "id": "road-mx7mebi8",
+      "u": 104.16602472265691,
+      "v": 29.45420514027112,
+      "length": 40,
+      "width": 24,
+      "rot": 0,
+      "type": "walkway"
+    },
+    {
+      "id": "road-mx7mf3dn",
+      "u": -19.738185975157023,
+      "v": 51.017392788845875,
+      "length": 60,
+      "width": 24,
+      "rot": 0,
+      "type": "walkway"
+    },
+    {
+      "id": "road-mx7mf6h7",
+      "u": -81.90806888530243,
+      "v": 41.75902150143423,
+      "length": 40,
+      "width": 24,
+      "rot": 0,
+      "type": "walkway"
+    },
+    {
+      "id": "road-mx7mf9lx",
+      "u": 195.96240136798806,
+      "v": 31.11390710458574,
+      "length": 40,
+      "width": 8,
+      "rot": 0,
+      "type": "walkway"
+    }
+  ]
+}

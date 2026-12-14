@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>جامعة عمار ثليجي - قطب 2 تيكنو | 3D Campus Walkthrough</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700&family=Inter:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="canvas-container"></div>
+
+  <!-- Projected 3D Building Labels -->
+  <div id="labels-layer" aria-hidden="true"></div>
+
+  <!-- Cinematic Flyover Intro Overlay -->
+  <div id="intro-overlay" class="intro-overlay">
+    <div class="intro-card">
+      <div class="intro-badge">جولة تفاعلية ثلاثية الأبعاد</div>
+      <h1 class="intro-title">جامعة عمار ثليجي — قطب 2 تيكنو</h1>
+      <p class="intro-sub" dir="ltr">University of Amar Telidji • Laghouat</p>
+      <div id="live-name-wrap" class="live-name-wrap" hidden>
+        <input type="text" id="player-name-input" class="live-name-input" maxlength="20" placeholder="اكتب اسمك ليراك الآخرون في القطب 2..." />
+      </div>
+      <button type="button" id="start-tour-btn" class="start-tour-btn">
+        <span>ابدأ الجولة</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="5 3 19 12 5 21 5 3"></polygon>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Proximity Building Info Pill -->
+  <div id="proximity-card" class="glass-pill proximity-card" aria-live="polite">
+    <span class="prox-dot"></span>
+    <div class="prox-text">
+      <span id="prox-title" class="prox-title"></span>
+      <span id="prox-desc" class="prox-desc"></span>
+    </div>
+  </div>
+
+  <!-- Top-Right: Brand, Return, Mute & 2D Satellite Mini-Map -->
+  <header class="hud-top-right">
+    <div class="top-right-controls">
+      <div class="glass-pill brand-pill">
+        <span class="status-dot"></span>
+        <div class="brand-text">
+          <span class="brand-title">جامعة عمار ثليجي • قطب 2 تيكنو</span>
+          <span class="brand-sub" dir="ltr">University of Amar Telidji — Pole 2 Techno</span>
+        </div>
+      </div>
+      <div class="action-row">
+        <button type="button" id="return-btn" class="glass-pill action-pill">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 14l-5-5 5-5"></path>
+            <path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5v0a5.5 5.5 0 0 1-5.5 5.5H11"></path>
+          </svg>
+          <span>العودة إلى المنصة</span>
+        </button>
+        <button type="button" id="mute-btn" class="glass-pill action-pill mute-pill" title="تشغيل/كتم الصوت">🔊</button>
+        <div id="live-badge" class="glass-pill live-badge" hidden>🟢 1 متصل الآن في القطب 2</div>
+      </div>
+    </div>
+    <div id="minimap-wrap" class="minimap-wrap" title="خريطة القمر الصناعي (اضغط للتكبير)">
+      <canvas id="minimap-canvas" width="260" height="260"></canvas>
+    </div>
+  </header>
+
+  <!-- Top-Left: Compact Collapsible Fast Teleport -->
+  <nav class="hud-teleport" aria-label="التنقل السريع">
+    <button type="button" id="teleport-toggle" class="glass-pill teleport-toggle" aria-expanded="false">
+      <span>📍</span>
+      <span>تنقل سريع</span>
+      <span class="tp-caret">▾</span>
+    </button>
+    <div id="teleport-drawer" class="teleport-drawer" hidden>
+      <div id="teleport-list" class="teleport-list"></div>
+    </div>
+  </nav>
+
+  <!-- Mobile Virtual Thumbstick (Auto-shown on touch / <900px) -->
+  <div id="joystick-zone" class="joystick-zone" aria-label="عصا التحكم">
+    <div id="joystick-base" class="joystick-base">
+      <div id="joystick-knob" class="joystick-knob"></div>
+    </div>
+  </div>
+
+  <!-- Desktop Controls Hint -->
+  <footer class="hud-bottom">
+    <div class="glass-pill controls-pill" dir="ltr">
+      <span><kbd>WASD</kbd> / <kbd>Arrows</kbd> Move</span>
+      <span class="sep">•</span>
+      <span><kbd>Shift</kbd> Run</span>
+      <span class="sep">•</span>
+      <span>Drag to Orbit</span>
+      <span class="sep">•</span>
+      <span>Scroll to Zoom</span>
+    </div>
+  </footer>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
